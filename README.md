@@ -7,7 +7,7 @@ This project presents a systematic quantitative trading strategy designed to dyn
 
 The most significant feature of this project is the implementation of a **Genetic Algorithm (GA)** to optimize the key strategy parameters, such as moving average periods and VIX thresholds. This approach moves beyond static, hard-coded rules and systematically searches for a more robust set of parameters to enhance performance.
 
-This project was developed out of a personal interest in financial markets and served as the primary catalyst for my decision to pursue a formal education in software development.
+
 
 ### Key Features
 
